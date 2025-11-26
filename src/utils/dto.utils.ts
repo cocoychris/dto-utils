@@ -8,7 +8,7 @@ import {
   ValidationError,
   ValidatorOptions,
 } from "class-validator";
-import { PlainObject } from "../types/plain-object.js";
+import { PlainObject } from "../types/plain-object.type.js";
 
 export function toDto<T extends Record<string, any>>(
   constructor: ClassConstructor<T>,
